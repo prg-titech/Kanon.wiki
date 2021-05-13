@@ -3,7 +3,9 @@ Developer's Note
 from Kanon_memo_by_masuhara
 
 ** Kanon
+
 *** URL: https://github.com/prg-titech/Kanon
+
 *** install
 **** readme を読め
 **** clone
