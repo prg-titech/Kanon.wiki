@@ -1,7 +1,7 @@
 Developer's Note
 
 from Kanon_memo_by_masuhara
-```
+
 ** Kanon
 *** URL: https://github.com/prg-titech/Kanon
 *** install
@@ -177,4 +177,3 @@ __$__.editor.moveCursorTo(6,21);
 ***** 描画時に
 **** breakpointを設定してデバグする
 ***** BrowserのDebugger、ファイルを開いて、breakpoint を設定、あとは使うとそこに落ちる
-```
